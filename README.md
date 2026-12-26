@@ -1,6 +1,8 @@
-![JAScript - Documents](docs/images/banner.jpg)
-
 # JAScript - Documents
+
+![Preview of the document folder](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/preview.gif)
+
+🎬 [Full video (MP4)](https://github.com/Almeiida1/JAScript---Documents/raw/main/JA%20Scripts%20Documents.mp4)
 
 A document folder for FiveM. Players write their own documents, sign them and hand them to each other, all inside a leather folder that opens on screen.
 
@@ -12,9 +14,9 @@ Works with **Qbox**, **QBCore** and **ESX** (detected automatically), in English
 
 | Folder | Templates | Signatures |
 | :---: | :---: | :---: |
-| ![Open folder](docs/images/folder.jpg) | ![Template editor](docs/images/templates.jpg) | ![Signing a document](docs/images/signatures.jpg) |
+| ![Open folder](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_02_folder.png) | ![Template editor](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_03_templates.png) | ![Signing a document](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_04_signatures.png) |
 | **Show and give** | **Official documents** | **Your own look** |
-| ![Showing a document](docs/images/show_give.jpg) | ![Official documents](docs/images/official.jpg) | ![Folder colours](docs/images/customize.jpg) |
+| ![Showing a document](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_05_show_give.png) | ![Official documents](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_06_official.png) | ![Folder colours](https://raw.githubusercontent.com/Almeiida1/JAScript---Documents/main/JAScript-Documents_07_customize.png) |
 
 ## Features
 
@@ -35,8 +37,8 @@ Works with **Qbox**, **QBCore** and **ESX** (detected automatically), in English
 
 ## Installation
 
-1. Download the resource and put it in your `resources` folder.
-2. Make sure the folder is called `JAScript-Documents`. GitHub adds `-main` to downloads, so remove it. Do not use spaces in the name: the interface would not load.
+1. Download [JAScript-Documents.zip](https://github.com/Almeiida1/JAScript---Documents/raw/main/JAScript-Documents.zip) and extract it.
+2. Put the `JAScript-Documents` folder in `resources`. Do not use spaces in the folder name: the interface would not load.
 3. Add this to `server.cfg`, after your framework:
 
    ```cfg
